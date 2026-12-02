@@ -1,39 +1,32 @@
-# Thorin AI - Projeto Localizado em C:\Projetos\Thorin-AI
+# Thorin-AI
 
-## Título
-Projeto para inteligência artificial localizado no Windows.
+## Título:
+Projeto Localizado em 'C:\Projetos\Thorin-AI'
 
-## Descrição
-Este projeto consiste em uma implementação básica de IA utilizando o TensorFlow e Python. O objetivo é criar um modelo que possa ser executado diretamente na máquina, sem a necessidade de instalações adicionais.
+## Descrição:
+Este projeto é uma aplicação AI desenvolvida para processamento e análise de dados.
 
-### Estrutura do Projeto
+### Estrutura do Projeto:
 
-- **README.md**: Este arquivo contém as instruções para uso do projeto.
-  - Título: `Thorin AI`
-  - Descrição: Introduz o contexto e os objetivos do projeto.
-  - Estrutura do Projeto: Explica como funciona cada parte do projeto.
+- **README.md**: Este arquivo contém as instruções básicas sobre como executar o projeto.
+- **instalar_thorin.bat**: Um script batch que permite instalar os requisitos necessários.
+- **modelfile**: O modelo de IA usado para processamento e análise de dados.
+- **thorin.py**: A implementação principal do programa.
 
-- **instalar_thorin.bat**: Este script permite a instalação dos pacotes necessários para execução do projeto. Ele deve ser executado com privilégios de administrador.
+### Como Executar:
 
-- **modelfile**: Arquivo contendo o código da rede neural utilizada no modelo.
-  - Descrição: Explica as principais características e parâmetros da rede neural.
+1. Execute o arquivo `install_thorin.bat` para garantir que todos os requisitos são instalados corretamente.
+2. Abra um terminal ou prompt de comando no diretório raiz do projeto (`C:\Projetos\Thorin-AI`).
+3. Execute o script Python `thorin.py`.
 
-- **thorin.py**: Script principal que controla a execução do projeto. Ele deve ser executado diretamente na máquina, sem a necessidade de instalações adicionais.
+### Próximos Passos/Roadmap:
 
-### Como Executar o Projeto
+- **Documentação**: Criar uma documentação detalhada para explicar como usar a aplicação.
+- **Integração com outros sistemas**: Estabelecer conexões com bancos de dados e outras ferramentas relevantes.
+- **Melhoria do Desempenho**: Optimizar o código para melhor desempenho em cenários de alta carga.
 
-1. Abra um terminal ou prompt de comando.
-2. Execute `instalar_thorin.bat` para instalar os pacotes necessários.
-3. Execute `thorin.py` para iniciar o projeto e executar a rede neural.
+### Prósseguir:
 
-### Próximos Passos/Roadmap
-
-- **Melhorias no modelo**: Implemente melhoramentos na estrutura da rede neural, como adicionar camadas adicionais ou alterações nas funções de ativação.
-- **Integração com outras bibliotecas**: Explore possibilidades para integrar o projeto com outras ferramentas e frameworks relevantes para IA (por exemplo, PyTorch).
-- **Documentação Completa**: Crie uma documentação detalhada do projeto, incluindo instruções de uso e um guia completo sobre como configurar os ambientes.
-
-## Próximos Passos/Roadmap
-
-1. Melhorias no modelo: Implemente melhoramentos na estrutura da rede neural, como adicionar camadas adicionais ou alterações nas funções de ativação.
-2. Integração com outras bibliotecas**: Explore possibilidades para integrar o projeto com outras ferramentas e frameworks relevantes para IA (por exemplo, PyTorch).
-3. Documentação Completa**: Crie uma documentação detalhada do projeto, incluindo instruções de uso e um guia completo sobre como configurar os ambientes.
+1. Leia os detalhes no arquivo `README.md`.
+2. Execute as etapas fornecidas para instalar e executar a aplicação.
+3. Inicie desenvolvimento do projeto, adicionando funcionalidades conforme necessário.
